@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-16 09:00",
+  "updated_at": "2026-11-23 09:00",
   "kotc": [
     {
       "name": "아리바이오",
       "code": "192230",
       "price": "27500",
-      "change": "3550",
-      "change_pct": "14.82",
-      "volume": "92",
-      "amount": "2527950",
+      "change": "1450",
+      "change_pct": "5.57",
+      "volume": "721",
+      "amount": "19406500",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4",
       "ranks": [
@@ -20,11 +20,11 @@
     {
       "name": "사운드백신",
       "code": "274460",
-      "price": "42",
-      "change": "7",
-      "change_pct": "20.0",
-      "volume": "15118",
-      "amount": "635277",
+      "price": "43",
+      "change": "4",
+      "change_pct": "10.26",
+      "volume": "36129",
+      "amount": "1736384",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%B1%EC%8B%A0",
       "ranks": [
@@ -36,11 +36,11 @@
     {
       "name": "한국지네틱바이오팜",
       "code": "241140",
-      "price": "2080",
-      "change": "480",
+      "price": "1859",
+      "change": "429",
       "change_pct": "30.0",
-      "volume": "150",
-      "amount": "312000",
+      "volume": "160",
+      "amount": "297440",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%ED%95%9C%EA%B5%AD%EC%A7%80%EB%84%A4%ED%8B%B1%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C",
       "ranks": [
@@ -50,18 +50,36 @@
       ]
     },
     {
-      "name": "다함이텍",
-      "code": "009280",
-      "price": "23500",
-      "change": "-8000",
-      "change_pct": "-25.4",
+      "name": "삼성메디슨",
+      "code": "018360",
+      "price": "9500",
+      "change": "100",
+      "change_pct": "1.06",
       "volume": "1",
-      "amount": "23500",
+      "amount": "9500",
       "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EB%8B%A4%ED%95%A8%EC%9D%B4%ED%85%8D",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%BC%EC%84%B1%EB%A9%94%EB%94%94%EC%8A%A8",
       "ranks": [
         "거래대금",
-        "거래량"
+        "거래량",
+        "상승률",
+        "시가총액"
+      ]
+    },
+    {
+      "name": "제이앤드",
+      "code": "104690",
+      "price": "27",
+      "change": "6",
+      "change_pct": "28.57",
+      "volume": "3",
+      "amount": "81",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%A0%9C%EC%9D%B4%EC%95%A4%EB%93%9C",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률"
       ]
     },
     {
@@ -119,30 +137,31 @@
       "ranks": [
         "시가총액"
       ]
-    },
-    {
-      "name": "삼성메디슨",
-      "code": "018360",
-      "price": "",
-      "change": "0",
-      "change_pct": "",
-      "volume": "",
-      "amount": "",
-      "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%BC%EC%84%B1%EB%A9%94%EB%94%94%EC%8A%A8",
-      "ranks": [
-        "시가총액"
-      ]
     }
   ],
   "seoul_exchange": [
+    {
+      "name": "컬리",
+      "code": "A408480",
+      "price": "21500",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 3401,
+      "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
+      "ranks": [
+        "거래량",
+        "인기"
+      ]
+    },
     {
       "name": "비바리퍼블리카",
       "code": "A285240",
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 3238,
+      "visit": 3071,
       "category": "fintech",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EB%B9%84%EB%B0%94%EB%A6%AC%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%B9%B4-17/",
@@ -154,57 +173,12 @@
       ]
     },
     {
-      "name": "유네코",
-      "code": "A064510",
-      "price": "600",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 600,
-      "category": "etc",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%9C%A0%EB%84%A4%EC%BD%94-778/",
-      "ranks": [
-        "거래량"
-      ]
-    },
-    {
-      "name": "컬리",
-      "code": "A408480",
-      "price": "23500",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 2944,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
-      "ranks": [
-        "거래량",
-        "인기"
-      ]
-    },
-    {
-      "name": "무신사",
-      "code": "A458860",
-      "price": "",
-      "change": "",
-      "change_pct": "",
-      "visit": 3139,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EB%AC%B4%EC%8B%A0%EC%82%AC-14/",
-      "ranks": [
-        "거래량",
-        "상승",
-        "인기"
-      ]
-    },
-    {
       "name": "에스엠랩",
       "code": "A419350",
-      "price": "790",
-      "change": "-31 (-3.78%)",
-      "change_pct": "-3.78",
-      "visit": 4269,
+      "price": "802",
+      "change": "2 (0.25%)",
+      "change_pct": "0.25",
+      "visit": 5352,
       "category": "manufacturing",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%97%90%EC%8A%A4%EC%97%A0%EB%9E%A9-48/",
@@ -220,12 +194,12 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 3523,
+      "visit": 2912,
       "category": "platform",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EB%91%90%EB%82%98%EB%AC%B4-327/",
       "ranks": [
-        "상승",
+        "거래량",
         "인기",
         "시총"
       ]
@@ -233,13 +207,57 @@
     {
       "name": "쎄니팡",
       "code": "A251430",
-      "price": "760",
-      "change": "-10 (-1.3%)",
-      "change_pct": "-1.3",
-      "visit": 4671,
+      "price": "600",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 4679,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%8E%84%EB%8B%88%ED%8C%A1-112/",
+      "ranks": [
+        "거래량",
+        "인기"
+      ]
+    },
+    {
+      "name": "한국산삼원",
+      "code": "A498420",
+      "price": "51",
+      "change": "3 (6.25%)",
+      "change_pct": "6.25",
+      "visit": 814,
+      "category": "etc",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%82%BC%EC%9B%90-3913/",
+      "ranks": [
+        "상승",
+        "인기"
+      ]
+    },
+    {
+      "name": "현대엔지니어링",
+      "code": "A064540",
+      "price": "",
+      "change": "",
+      "change_pct": "",
+      "visit": 246,
+      "category": "manufacturing",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%ED%98%84%EB%8C%80%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-136/",
+      "ranks": [
+        "상승"
+      ]
+    },
+    {
+      "name": "무신사",
+      "code": "A458860",
+      "price": "",
+      "change": "",
+      "change_pct": "",
+      "visit": 2253,
+      "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EB%AC%B4%EC%8B%A0%EC%82%AC-14/",
       "ranks": [
         "상승",
         "인기"
@@ -248,39 +266,11 @@
     {
       "name": "야놀자",
       "code": "A350920",
-      "price": "11950",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 2033,
+      "price": "11050",
+      "change": "-200 (-1.78%)",
+      "change_pct": "-1.78",
+      "visit": 2354,
       "category": "platform",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "뱅크샐러드",
-      "code": "A441000",
-      "price": "7800",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 922,
-      "category": "fintech",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "한국산삼원",
-      "code": "A498420",
-      "price": "45",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 847,
-      "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/",
       "ranks": [
@@ -290,11 +280,25 @@
     {
       "name": "오아시스",
       "code": "A370190",
-      "price": "10000",
+      "price": "9300",
       "change": "0 (0%)",
       "change_pct": "0",
-      "visit": 746,
+      "visit": 911,
       "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/",
+      "ranks": [
+        "인기"
+      ]
+    },
+    {
+      "name": "빗썸",
+      "code": "A341650",
+      "price": "153400",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 733,
+      "category": "fintech",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/",
       "ranks": [
@@ -321,7 +325,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 53,
+      "visit": 64,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%9A%B0-3456/",
@@ -335,7 +339,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 43,
+      "visit": 35,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85%EB%B3%B4%ED%97%98-212/",
@@ -348,9 +352,9 @@
     {
       "name": "두나무",
       "code": "389930",
-      "price": "276000",
-      "change_pct": "-4.83",
-      "board_count": 226,
+      "price": "251000",
+      "change_pct": "-4.2",
+      "board_count": 109,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/389930",
@@ -360,14 +364,14 @@
         "상승률",
         "시총"
       ],
-      "volume": "4247"
+      "volume": "328"
     },
     {
       "name": "무신사",
       "code": "458860",
-      "price": "21800",
-      "change_pct": "0",
-      "board_count": 48,
+      "price": "20000",
+      "change_pct": "1.01",
+      "board_count": 50,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/458860",
@@ -379,14 +383,14 @@
         "시총",
         "매출상승"
       ],
-      "volume": "1065"
+      "volume": "14134"
     },
     {
       "name": "컬리",
       "code": "408480",
-      "price": "22900",
-      "change_pct": "-0.87",
-      "board_count": 45,
+      "price": "23100",
+      "change_pct": "0.87",
+      "board_count": 32,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/408480",
@@ -396,63 +400,14 @@
         "상승률",
         "시총"
       ],
-      "volume": "514"
-    },
-    {
-      "name": "오아시스",
-      "code": "370190",
-      "price": "9000",
-      "change_pct": "-0.55",
-      "board_count": 25,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/370190",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "2099"
-    },
-    {
-      "name": "빗썸",
-      "code": "341650",
-      "price": "130000",
-      "change_pct": "0",
-      "board_count": 18,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/341650",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "64"
-    },
-    {
-      "name": "오리온이엔씨",
-      "code": "416920",
-      "price": "2850",
-      "change_pct": "-0.35",
-      "board_count": 17,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/416920",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume": "1901"
+      "volume": "1838"
     },
     {
       "name": "야놀자",
       "code": "350920",
-      "price": "11300",
-      "change_pct": "-6.61",
-      "board_count": 32,
+      "price": "11400",
+      "change_pct": "-11.63",
+      "board_count": 29,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/350920",
@@ -462,28 +417,45 @@
         "상승률",
         "시총"
       ],
-      "volume": "166"
+      "volume": "156"
     },
     {
-      "name": "에스엠랩",
-      "code": "419350",
-      "price": "845",
-      "change_pct": "11.18",
-      "board_count": 35,
+      "name": "오리온이엔씨",
+      "code": "416920",
+      "price": "2980",
+      "change_pct": "1.71",
+      "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/419350",
+      "url": "https://ustock.naver.com/stock/416920",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "2313"
+      "volume": "839"
+    },
+    {
+      "name": "빗썸",
+      "code": "341650",
+      "price": "103000",
+      "change_pct": "0",
+      "board_count": 25,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/341650",
+      "ranks": [
+        "거래량",
+        "인기",
+        "상승률",
+        "시총"
+      ],
+      "volume": "24"
     },
     {
       "name": "셀메드",
       "code": "238930",
-      "price": "4310",
-      "change_pct": "0",
+      "price": "4000",
+      "change_pct": "-4.76",
       "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
@@ -492,44 +464,28 @@
         "거래량",
         "인기"
       ],
-      "volume": "247"
+      "volume": "0"
     },
     {
-      "name": "아이월드제약",
-      "code": "323530",
-      "price": "310",
-      "change_pct": "1.64",
-      "board_count": 14,
+      "name": "에스엠랩",
+      "code": "419350",
+      "price": "840",
+      "change_pct": "-2.33",
+      "board_count": 37,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/323530",
+      "url": "https://ustock.naver.com/stock/419350",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "1737"
-    },
-    {
-      "name": "케이솔루션",
-      "code": "413490",
-      "price": "6600",
-      "change_pct": "1.54",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/413490",
-      "ranks": [
-        "거래량",
-        "인기",
-        "매출상승"
-      ],
-      "volume": "0"
+      "volume": "751"
     },
     {
       "name": "에너진",
       "code": "403680",
-      "price": "2700",
-      "change_pct": "8",
+      "price": "2500",
+      "change_pct": "0",
       "board_count": 16,
       "ipo_badge": false,
       "platform": "네이버비상장",
@@ -538,47 +494,65 @@
         "거래량",
         "인기"
       ],
-      "volume": "100"
+      "volume": "40"
     },
     {
-      "name": "메타빌드",
-      "code": "469270",
-      "price": "5500",
+      "name": "오아시스",
+      "code": "370190",
+      "price": "8800",
       "change_pct": "0",
-      "board_count": 3,
+      "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/469270",
+      "url": "https://ustock.naver.com/stock/370190",
       "ranks": [
         "거래량",
-        "인기"
+        "인기",
+        "상승률",
+        "시총"
       ],
-      "volume": "36"
+      "volume": "0"
     },
     {
-      "name": "솔젠트",
-      "code": "145730",
-      "price": "800",
-      "change_pct": "-20",
+      "name": "케이솔루션",
+      "code": "413490",
+      "price": "6550",
+      "change_pct": "0",
       "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/145730",
+      "url": "https://ustock.naver.com/stock/413490",
+      "ranks": [
+        "거래량",
+        "인기",
+        "매출상승"
+      ],
+      "volume": "1"
+    },
+    {
+      "name": "아이월드제약",
+      "code": "323530",
+      "price": "320",
+      "change_pct": "0",
+      "board_count": 13,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/323530",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "17"
+      "volume": "5"
     },
     {
-      "name": "비바리퍼블리카",
-      "code": "285240",
-      "price": "43000",
-      "change_pct": "-1.15",
-      "board_count": 30,
+      "name": "뉴라텍",
+      "code": "0134Y0",
+      "price": "8000",
+      "change_pct": "2.56",
+      "board_count": 9,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/285240",
+      "url": "https://ustock.naver.com/stock/0134Y0",
       "ranks": [
         "인기",
         "상승률",
@@ -587,25 +561,11 @@
       ]
     },
     {
-      "name": "바이오제닉스",
-      "code": "215820",
-      "price": "9500",
-      "change_pct": "-13.64",
-      "board_count": 3,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/215820",
-      "ranks": [
-        "인기",
-        "매출상승"
-      ]
-    },
-    {
       "name": "그래핀스퀘어",
       "code": "245060",
-      "price": "73500",
-      "change_pct": "-6.37",
-      "board_count": 45,
+      "price": "54500",
+      "change_pct": "0",
+      "board_count": 16,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/245060",
@@ -616,53 +576,11 @@
       ]
     },
     {
-      "name": "수양켐텍",
-      "code": "163290",
-      "price": "14500",
-      "change_pct": "0",
-      "board_count": 7,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/163290",
-      "ranks": [
-        "인기",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "LPK로보틱스",
-      "code": "183350",
-      "price": "6200",
-      "change_pct": "0",
-      "board_count": 5,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/183350",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "현대엔지니어링",
-      "code": "064540",
-      "price": "24500",
-      "change_pct": "0",
-      "board_count": 17,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/064540",
-      "ranks": [
-        "인기",
-        "상승률",
-        "시총"
-      ]
-    },
-    {
       "name": "에스아이플렉스",
       "code": "075050",
-      "price": "27800",
-      "change_pct": "0",
-      "board_count": 5,
+      "price": "27700",
+      "change_pct": "-2.12",
+      "board_count": 7,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/075050",
@@ -674,24 +592,56 @@
       ]
     },
     {
-      "name": "엔지노믹스",
-      "code": "273400",
-      "price": "7000",
-      "change_pct": "-22.22",
-      "board_count": 4,
+      "name": "비나우",
+      "code": "0082M0",
+      "price": "4220000",
+      "change_pct": "0",
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/273400",
+      "url": "https://ustock.naver.com/stock/0082M0",
       "ranks": [
-        "인기"
+        "인기",
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바즈바이오메딕",
+      "code": "474630",
+      "price": "13000",
+      "change_pct": "0",
+      "board_count": 2,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/474630",
+      "ranks": [
+        "인기",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "세미솔루션",
+      "code": "292070",
+      "price": "8300",
+      "change_pct": "0",
+      "board_count": 4,
+      "ipo_badge": true,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/292070",
+      "ranks": [
+        "인기",
+        "상장준비",
+        "매출상승"
       ]
     },
     {
       "name": "싸이버로지텍",
       "code": "052700",
       "price": "13000",
-      "change_pct": "0",
-      "board_count": 6,
+      "change_pct": "-3.7",
+      "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/052700",
@@ -703,11 +653,27 @@
       ]
     },
     {
+      "name": "비바리퍼블리카",
+      "code": "285240",
+      "price": "42500",
+      "change_pct": "0",
+      "board_count": 21,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/285240",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
       "name": "지씨에스",
       "code": "354450",
-      "price": "6500",
+      "price": "5000",
       "change_pct": "0",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/354450",
@@ -717,24 +683,39 @@
       ]
     },
     {
-      "name": "서울로보틱스",
-      "code": "0024P0",
-      "price": "6000",
-      "change_pct": "0",
-      "board_count": 3,
+      "name": "빗썸에셋",
+      "code": "0091N0",
+      "price": "22000",
+      "change_pct": "0.46",
+      "board_count": 4,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0024P0",
+      "url": "https://ustock.naver.com/stock/0091N0",
       "ranks": [
         "인기"
       ]
     },
     {
+      "name": "현대엔지니어링",
+      "code": "064540",
+      "price": "24000",
+      "change_pct": "0",
+      "board_count": 20,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/064540",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총"
+      ]
+    },
+    {
       "name": "한국증권금융",
       "code": "028820",
-      "price": "19500",
-      "change_pct": "0",
-      "board_count": 13,
+      "price": "18000",
+      "change_pct": "0.56",
+      "board_count": 15,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/028820",
@@ -745,30 +726,29 @@
       ]
     },
     {
-      "name": "세미솔루션",
-      "code": "292070",
-      "price": "11000",
+      "name": "서울로보틱스",
+      "code": "0024P0",
+      "price": "6000",
       "change_pct": "0",
-      "board_count": 6,
-      "ipo_badge": true,
+      "board_count": 5,
+      "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/292070",
+      "url": "https://ustock.naver.com/stock/0024P0",
       "ranks": [
-        "인기",
-        "상장준비",
-        "매출상승"
+        "인기"
       ]
     },
     {
-      "name": "리딩투자증권",
-      "code": "044130",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
+      "name": "알앤엘재생의학연구소",
+      "code": "003190",
+      "price": "2100",
+      "change_pct": "0",
+      "board_count": 9,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/044130",
+      "url": "https://ustock.naver.com/stock/003190",
       "ranks": [
+        "인기",
         "상승률",
         "시총"
       ]
@@ -776,12 +756,54 @@
     {
       "name": "현대카드",
       "code": "065900",
-      "price": "",
-      "change_pct": "",
-      "board_count": 5,
+      "price": "11400",
+      "change_pct": "0",
+      "board_count": 6,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/065900",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총"
+      ]
+    },
+    {
+      "name": "뷰텔",
+      "code": "273220",
+      "price": "23000",
+      "change_pct": "0",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/273220",
+      "ranks": [
+        "인기",
+        "시총"
+      ]
+    },
+    {
+      "name": "브이페이먼츠",
+      "code": "373560",
+      "price": "12",
+      "change_pct": "0",
+      "board_count": 2,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/373560",
+      "ranks": [
+        "인기"
+      ]
+    },
+    {
+      "name": "리딩투자증권",
+      "code": "044130",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/044130",
       "ranks": [
         "상승률",
         "시총"
@@ -792,39 +814,10 @@
       "code": "340460",
       "price": "",
       "change_pct": "",
-      "board_count": 7,
+      "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/340460",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "에스케이플라즈마",
-      "code": "363540",
-      "price": "",
-      "change_pct": "",
-      "board_count": 7,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/363540",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "뉴라텍",
-      "code": "0134Y0",
-      "price": "",
-      "change_pct": "",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0134Y0",
       "ranks": [
         "상승률",
         "시총",
@@ -836,7 +829,7 @@
       "code": "169310",
       "price": "",
       "change_pct": "",
-      "board_count": 5,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/169310",
@@ -846,75 +839,17 @@
       ]
     },
     {
-      "name": "알앤엘재생의학연구소",
-      "code": "003190",
+      "name": "에스케이플라즈마",
+      "code": "363540",
       "price": "",
       "change_pct": "",
-      "board_count": 7,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/003190",
+      "url": "https://ustock.naver.com/stock/363540",
       "ranks": [
         "상승률",
         "시총"
-      ]
-    },
-    {
-      "name": "아크로스",
-      "code": "268200",
-      "price": "",
-      "change_pct": "",
-      "board_count": 1,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/268200",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "바디프랜드",
-      "code": "191390",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/191390",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "비나우",
-      "code": "0082M0",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0082M0",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "당근마켓",
-      "code": "426920",
-      "price": "",
-      "change_pct": "",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/426920",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
       ]
     },
     {
@@ -931,11 +866,54 @@
       ]
     },
     {
+      "name": "아크로스",
+      "code": "268200",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/268200",
+      "ranks": [
+        "상승률",
+        "시총"
+      ]
+    },
+    {
+      "name": "당근마켓",
+      "code": "426920",
+      "price": "",
+      "change_pct": "",
+      "board_count": 8,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/426920",
+      "ranks": [
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바디프랜드",
+      "code": "191390",
+      "price": "",
+      "change_pct": "",
+      "board_count": 6,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/191390",
+      "ranks": [
+        "상승률",
+        "시총"
+      ]
+    },
+    {
       "name": "패스트파이브",
       "code": "347800",
       "price": "",
       "change_pct": "",
-      "board_count": 4,
+      "board_count": 3,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/347800",
@@ -1039,7 +1017,7 @@
       "code": "170190",
       "price": "",
       "change_pct": "",
-      "board_count": 9,
+      "board_count": 5,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/170190",
@@ -1065,7 +1043,7 @@
       "code": "497430",
       "price": "",
       "change_pct": "",
-      "board_count": 1,
+      "board_count": 2,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/497430",
@@ -1223,37 +1201,10 @@
       "code": "424700",
       "price": "",
       "change_pct": "",
-      "board_count": 8,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/424700",
-      "ranks": [
-        "시총"
-      ]
-    },
-    {
-      "name": "한국신용데이터",
-      "code": "360160",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/360160",
-      "ranks": [
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "피노바이오",
-      "code": "390710",
-      "price": "",
-      "change_pct": "",
-      "board_count": 8,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/390710",
       "ranks": [
         "시총"
       ]
@@ -1263,7 +1214,7 @@
       "code": "067430",
       "price": "",
       "change_pct": "",
-      "board_count": 2,
+      "board_count": 5,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/067430",
@@ -1276,13 +1227,26 @@
       "code": "232150",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/232150",
       "ranks": [
         "시총",
         "매출상승"
+      ]
+    },
+    {
+      "name": "아이지에이웍스",
+      "code": "438340",
+      "price": "",
+      "change_pct": "",
+      "board_count": 3,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/438340",
+      "ranks": [
+        "시총"
       ]
     },
     {
@@ -1307,19 +1271,6 @@
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/039330",
-      "ranks": [
-        "매출상승"
-      ]
-    },
-    {
-      "name": "바즈바이오메딕",
-      "code": "474630",
-      "price": "",
-      "change_pct": "",
-      "board_count": 5,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/474630",
       "ranks": [
         "매출상승"
       ]
@@ -1381,10 +1332,23 @@
       "code": "247670",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 1,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/247670",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "수양켐텍",
+      "code": "163290",
+      "price": "",
+      "change_pct": "",
+      "board_count": 8,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/163290",
       "ranks": [
         "매출상승"
       ]
@@ -1394,7 +1358,7 @@
       "code": "082130",
       "price": "",
       "change_pct": "",
-      "board_count": 2,
+      "board_count": 1,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/082130",
@@ -1420,7 +1384,7 @@
       "code": "039090",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/039090",
@@ -1437,6 +1401,32 @@
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/0013S0",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바이오제닉스",
+      "code": "215820",
+      "price": "",
+      "change_pct": "",
+      "board_count": 6,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/215820",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "한국신용데이터",
+      "code": "360160",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/360160",
       "ranks": [
         "매출상승"
       ]
@@ -1460,10 +1450,10 @@
       "name": "아리바이오",
       "code": "192230",
       "price": "27500",
-      "change": "3550",
-      "change_pct": "14.82",
-      "volume": "92",
-      "amount": "2527950",
+      "change": "1450",
+      "change_pct": "5.57",
+      "volume": "721",
+      "amount": "19406500",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4",
       "ranks": [
@@ -1475,11 +1465,11 @@
     {
       "name": "사운드백신",
       "code": "274460",
-      "price": "42",
-      "change": "7",
-      "change_pct": "20.0",
-      "volume": "15118",
-      "amount": "635277",
+      "price": "43",
+      "change": "4",
+      "change_pct": "10.26",
+      "volume": "36129",
+      "amount": "1736384",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%B1%EC%8B%A0",
       "ranks": [
@@ -1491,11 +1481,11 @@
     {
       "name": "한국지네틱바이오팜",
       "code": "241140",
-      "price": "2080",
-      "change": "480",
+      "price": "1859",
+      "change": "429",
       "change_pct": "30.0",
-      "volume": "150",
-      "amount": "312000",
+      "volume": "160",
+      "amount": "297440",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%ED%95%9C%EA%B5%AD%EC%A7%80%EB%84%A4%ED%8B%B1%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C",
       "ranks": [
@@ -1505,18 +1495,36 @@
       ]
     },
     {
-      "name": "다함이텍",
-      "code": "009280",
-      "price": "23500",
-      "change": "-8000",
-      "change_pct": "-25.4",
+      "name": "삼성메디슨",
+      "code": "018360",
+      "price": "9500",
+      "change": "100",
+      "change_pct": "1.06",
       "volume": "1",
-      "amount": "23500",
+      "amount": "9500",
       "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EB%8B%A4%ED%95%A8%EC%9D%B4%ED%85%8D",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%BC%EC%84%B1%EB%A9%94%EB%94%94%EC%8A%A8",
       "ranks": [
         "거래대금",
-        "거래량"
+        "거래량",
+        "상승률",
+        "시가총액"
+      ]
+    },
+    {
+      "name": "제이앤드",
+      "code": "104690",
+      "price": "27",
+      "change": "6",
+      "change_pct": "28.57",
+      "volume": "3",
+      "amount": "81",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%A0%9C%EC%9D%B4%EC%95%A4%EB%93%9C",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률"
       ]
     },
     {
@@ -1576,17 +1584,18 @@
       ]
     },
     {
-      "name": "삼성메디슨",
-      "code": "018360",
-      "price": "",
-      "change": "0",
-      "change_pct": "",
-      "volume": "",
-      "amount": "",
-      "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%BC%EC%84%B1%EB%A9%94%EB%94%94%EC%8A%A8",
+      "name": "컬리",
+      "code": "A408480",
+      "price": "21500",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 3401,
+      "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
       "ranks": [
-        "시가총액"
+        "거래량",
+        "인기"
       ]
     },
     {
@@ -1595,7 +1604,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 3238,
+      "visit": 3071,
       "category": "fintech",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EB%B9%84%EB%B0%94%EB%A6%AC%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%B9%B4-17/",
@@ -1607,57 +1616,12 @@
       ]
     },
     {
-      "name": "유네코",
-      "code": "A064510",
-      "price": "600",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 600,
-      "category": "etc",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%9C%A0%EB%84%A4%EC%BD%94-778/",
-      "ranks": [
-        "거래량"
-      ]
-    },
-    {
-      "name": "컬리",
-      "code": "A408480",
-      "price": "23500",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 2944,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
-      "ranks": [
-        "거래량",
-        "인기"
-      ]
-    },
-    {
-      "name": "무신사",
-      "code": "A458860",
-      "price": "",
-      "change": "",
-      "change_pct": "",
-      "visit": 3139,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EB%AC%B4%EC%8B%A0%EC%82%AC-14/",
-      "ranks": [
-        "거래량",
-        "상승",
-        "인기"
-      ]
-    },
-    {
       "name": "에스엠랩",
       "code": "A419350",
-      "price": "790",
-      "change": "-31 (-3.78%)",
-      "change_pct": "-3.78",
-      "visit": 4269,
+      "price": "802",
+      "change": "2 (0.25%)",
+      "change_pct": "0.25",
+      "visit": 5352,
       "category": "manufacturing",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%97%90%EC%8A%A4%EC%97%A0%EB%9E%A9-48/",
@@ -1673,12 +1637,12 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 3523,
+      "visit": 2912,
       "category": "platform",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EB%91%90%EB%82%98%EB%AC%B4-327/",
       "ranks": [
-        "상승",
+        "거래량",
         "인기",
         "시총"
       ]
@@ -1686,13 +1650,57 @@
     {
       "name": "쎄니팡",
       "code": "A251430",
-      "price": "760",
-      "change": "-10 (-1.3%)",
-      "change_pct": "-1.3",
-      "visit": 4671,
+      "price": "600",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 4679,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%8E%84%EB%8B%88%ED%8C%A1-112/",
+      "ranks": [
+        "거래량",
+        "인기"
+      ]
+    },
+    {
+      "name": "한국산삼원",
+      "code": "A498420",
+      "price": "51",
+      "change": "3 (6.25%)",
+      "change_pct": "6.25",
+      "visit": 814,
+      "category": "etc",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%82%BC%EC%9B%90-3913/",
+      "ranks": [
+        "상승",
+        "인기"
+      ]
+    },
+    {
+      "name": "현대엔지니어링",
+      "code": "A064540",
+      "price": "",
+      "change": "",
+      "change_pct": "",
+      "visit": 246,
+      "category": "manufacturing",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%ED%98%84%EB%8C%80%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-136/",
+      "ranks": [
+        "상승"
+      ]
+    },
+    {
+      "name": "무신사",
+      "code": "A458860",
+      "price": "",
+      "change": "",
+      "change_pct": "",
+      "visit": 2253,
+      "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EB%AC%B4%EC%8B%A0%EC%82%AC-14/",
       "ranks": [
         "상승",
         "인기"
@@ -1701,39 +1709,11 @@
     {
       "name": "야놀자",
       "code": "A350920",
-      "price": "11950",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 2033,
+      "price": "11050",
+      "change": "-200 (-1.78%)",
+      "change_pct": "-1.78",
+      "visit": 2354,
       "category": "platform",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "뱅크샐러드",
-      "code": "A441000",
-      "price": "7800",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 922,
-      "category": "fintech",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "한국산삼원",
-      "code": "A498420",
-      "price": "45",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 847,
-      "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/",
       "ranks": [
@@ -1743,11 +1723,25 @@
     {
       "name": "오아시스",
       "code": "A370190",
-      "price": "10000",
+      "price": "9300",
       "change": "0 (0%)",
       "change_pct": "0",
-      "visit": 746,
+      "visit": 911,
       "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/",
+      "ranks": [
+        "인기"
+      ]
+    },
+    {
+      "name": "빗썸",
+      "code": "A341650",
+      "price": "153400",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 733,
+      "category": "fintech",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/",
       "ranks": [
@@ -1774,7 +1768,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 53,
+      "visit": 64,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%9A%B0-3456/",
@@ -1788,7 +1782,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 43,
+      "visit": 35,
       "category": "etc",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85%EB%B3%B4%ED%97%98-212/",
@@ -1799,9 +1793,9 @@
     {
       "name": "두나무",
       "code": "389930",
-      "price": "276000",
-      "change_pct": "-4.83",
-      "board_count": 226,
+      "price": "251000",
+      "change_pct": "-4.2",
+      "board_count": 109,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/389930",
@@ -1811,14 +1805,14 @@
         "상승률",
         "시총"
       ],
-      "volume": "4247"
+      "volume": "328"
     },
     {
       "name": "무신사",
       "code": "458860",
-      "price": "21800",
-      "change_pct": "0",
-      "board_count": 48,
+      "price": "20000",
+      "change_pct": "1.01",
+      "board_count": 50,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/458860",
@@ -1830,14 +1824,14 @@
         "시총",
         "매출상승"
       ],
-      "volume": "1065"
+      "volume": "14134"
     },
     {
       "name": "컬리",
       "code": "408480",
-      "price": "22900",
-      "change_pct": "-0.87",
-      "board_count": 45,
+      "price": "23100",
+      "change_pct": "0.87",
+      "board_count": 32,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/408480",
@@ -1847,63 +1841,14 @@
         "상승률",
         "시총"
       ],
-      "volume": "514"
-    },
-    {
-      "name": "오아시스",
-      "code": "370190",
-      "price": "9000",
-      "change_pct": "-0.55",
-      "board_count": 25,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/370190",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "2099"
-    },
-    {
-      "name": "빗썸",
-      "code": "341650",
-      "price": "130000",
-      "change_pct": "0",
-      "board_count": 18,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/341650",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "64"
-    },
-    {
-      "name": "오리온이엔씨",
-      "code": "416920",
-      "price": "2850",
-      "change_pct": "-0.35",
-      "board_count": 17,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/416920",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume": "1901"
+      "volume": "1838"
     },
     {
       "name": "야놀자",
       "code": "350920",
-      "price": "11300",
-      "change_pct": "-6.61",
-      "board_count": 32,
+      "price": "11400",
+      "change_pct": "-11.63",
+      "board_count": 29,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/350920",
@@ -1913,28 +1858,45 @@
         "상승률",
         "시총"
       ],
-      "volume": "166"
+      "volume": "156"
     },
     {
-      "name": "에스엠랩",
-      "code": "419350",
-      "price": "845",
-      "change_pct": "11.18",
-      "board_count": 35,
+      "name": "오리온이엔씨",
+      "code": "416920",
+      "price": "2980",
+      "change_pct": "1.71",
+      "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/419350",
+      "url": "https://ustock.naver.com/stock/416920",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "2313"
+      "volume": "839"
+    },
+    {
+      "name": "빗썸",
+      "code": "341650",
+      "price": "103000",
+      "change_pct": "0",
+      "board_count": 25,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/341650",
+      "ranks": [
+        "거래량",
+        "인기",
+        "상승률",
+        "시총"
+      ],
+      "volume": "24"
     },
     {
       "name": "셀메드",
       "code": "238930",
-      "price": "4310",
-      "change_pct": "0",
+      "price": "4000",
+      "change_pct": "-4.76",
       "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
@@ -1943,44 +1905,28 @@
         "거래량",
         "인기"
       ],
-      "volume": "247"
+      "volume": "0"
     },
     {
-      "name": "아이월드제약",
-      "code": "323530",
-      "price": "310",
-      "change_pct": "1.64",
-      "board_count": 14,
+      "name": "에스엠랩",
+      "code": "419350",
+      "price": "840",
+      "change_pct": "-2.33",
+      "board_count": 37,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/323530",
+      "url": "https://ustock.naver.com/stock/419350",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "1737"
-    },
-    {
-      "name": "케이솔루션",
-      "code": "413490",
-      "price": "6600",
-      "change_pct": "1.54",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/413490",
-      "ranks": [
-        "거래량",
-        "인기",
-        "매출상승"
-      ],
-      "volume": "0"
+      "volume": "751"
     },
     {
       "name": "에너진",
       "code": "403680",
-      "price": "2700",
-      "change_pct": "8",
+      "price": "2500",
+      "change_pct": "0",
       "board_count": 16,
       "ipo_badge": false,
       "platform": "네이버비상장",
@@ -1989,47 +1935,65 @@
         "거래량",
         "인기"
       ],
-      "volume": "100"
+      "volume": "40"
     },
     {
-      "name": "메타빌드",
-      "code": "469270",
-      "price": "5500",
+      "name": "오아시스",
+      "code": "370190",
+      "price": "8800",
       "change_pct": "0",
-      "board_count": 3,
+      "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/469270",
+      "url": "https://ustock.naver.com/stock/370190",
       "ranks": [
         "거래량",
-        "인기"
+        "인기",
+        "상승률",
+        "시총"
       ],
-      "volume": "36"
+      "volume": "0"
     },
     {
-      "name": "솔젠트",
-      "code": "145730",
-      "price": "800",
-      "change_pct": "-20",
+      "name": "케이솔루션",
+      "code": "413490",
+      "price": "6550",
+      "change_pct": "0",
       "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/145730",
+      "url": "https://ustock.naver.com/stock/413490",
+      "ranks": [
+        "거래량",
+        "인기",
+        "매출상승"
+      ],
+      "volume": "1"
+    },
+    {
+      "name": "아이월드제약",
+      "code": "323530",
+      "price": "320",
+      "change_pct": "0",
+      "board_count": 13,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/323530",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "17"
+      "volume": "5"
     },
     {
-      "name": "비바리퍼블리카",
-      "code": "285240",
-      "price": "43000",
-      "change_pct": "-1.15",
-      "board_count": 30,
+      "name": "뉴라텍",
+      "code": "0134Y0",
+      "price": "8000",
+      "change_pct": "2.56",
+      "board_count": 9,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/285240",
+      "url": "https://ustock.naver.com/stock/0134Y0",
       "ranks": [
         "인기",
         "상승률",
@@ -2038,25 +2002,11 @@
       ]
     },
     {
-      "name": "바이오제닉스",
-      "code": "215820",
-      "price": "9500",
-      "change_pct": "-13.64",
-      "board_count": 3,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/215820",
-      "ranks": [
-        "인기",
-        "매출상승"
-      ]
-    },
-    {
       "name": "그래핀스퀘어",
       "code": "245060",
-      "price": "73500",
-      "change_pct": "-6.37",
-      "board_count": 45,
+      "price": "54500",
+      "change_pct": "0",
+      "board_count": 16,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/245060",
@@ -2067,53 +2017,11 @@
       ]
     },
     {
-      "name": "수양켐텍",
-      "code": "163290",
-      "price": "14500",
-      "change_pct": "0",
-      "board_count": 7,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/163290",
-      "ranks": [
-        "인기",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "LPK로보틱스",
-      "code": "183350",
-      "price": "6200",
-      "change_pct": "0",
-      "board_count": 5,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/183350",
-      "ranks": [
-        "인기"
-      ]
-    },
-    {
-      "name": "현대엔지니어링",
-      "code": "064540",
-      "price": "24500",
-      "change_pct": "0",
-      "board_count": 17,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/064540",
-      "ranks": [
-        "인기",
-        "상승률",
-        "시총"
-      ]
-    },
-    {
       "name": "에스아이플렉스",
       "code": "075050",
-      "price": "27800",
-      "change_pct": "0",
-      "board_count": 5,
+      "price": "27700",
+      "change_pct": "-2.12",
+      "board_count": 7,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/075050",
@@ -2125,24 +2033,56 @@
       ]
     },
     {
-      "name": "엔지노믹스",
-      "code": "273400",
-      "price": "7000",
-      "change_pct": "-22.22",
-      "board_count": 4,
+      "name": "비나우",
+      "code": "0082M0",
+      "price": "4220000",
+      "change_pct": "0",
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/273400",
+      "url": "https://ustock.naver.com/stock/0082M0",
       "ranks": [
-        "인기"
+        "인기",
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바즈바이오메딕",
+      "code": "474630",
+      "price": "13000",
+      "change_pct": "0",
+      "board_count": 2,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/474630",
+      "ranks": [
+        "인기",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "세미솔루션",
+      "code": "292070",
+      "price": "8300",
+      "change_pct": "0",
+      "board_count": 4,
+      "ipo_badge": true,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/292070",
+      "ranks": [
+        "인기",
+        "상장준비",
+        "매출상승"
       ]
     },
     {
       "name": "싸이버로지텍",
       "code": "052700",
       "price": "13000",
-      "change_pct": "0",
-      "board_count": 6,
+      "change_pct": "-3.7",
+      "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/052700",
@@ -2154,11 +2094,27 @@
       ]
     },
     {
+      "name": "비바리퍼블리카",
+      "code": "285240",
+      "price": "42500",
+      "change_pct": "0",
+      "board_count": 21,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/285240",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
       "name": "지씨에스",
       "code": "354450",
-      "price": "6500",
+      "price": "5000",
       "change_pct": "0",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/354450",
@@ -2168,24 +2124,39 @@
       ]
     },
     {
-      "name": "서울로보틱스",
-      "code": "0024P0",
-      "price": "6000",
-      "change_pct": "0",
-      "board_count": 3,
+      "name": "빗썸에셋",
+      "code": "0091N0",
+      "price": "22000",
+      "change_pct": "0.46",
+      "board_count": 4,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0024P0",
+      "url": "https://ustock.naver.com/stock/0091N0",
       "ranks": [
         "인기"
       ]
     },
     {
+      "name": "현대엔지니어링",
+      "code": "064540",
+      "price": "24000",
+      "change_pct": "0",
+      "board_count": 20,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/064540",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총"
+      ]
+    },
+    {
       "name": "한국증권금융",
       "code": "028820",
-      "price": "19500",
-      "change_pct": "0",
-      "board_count": 13,
+      "price": "18000",
+      "change_pct": "0.56",
+      "board_count": 15,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/028820",
@@ -2196,30 +2167,29 @@
       ]
     },
     {
-      "name": "세미솔루션",
-      "code": "292070",
-      "price": "11000",
+      "name": "서울로보틱스",
+      "code": "0024P0",
+      "price": "6000",
       "change_pct": "0",
-      "board_count": 6,
-      "ipo_badge": true,
+      "board_count": 5,
+      "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/292070",
+      "url": "https://ustock.naver.com/stock/0024P0",
       "ranks": [
-        "인기",
-        "상장준비",
-        "매출상승"
+        "인기"
       ]
     },
     {
-      "name": "리딩투자증권",
-      "code": "044130",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
+      "name": "알앤엘재생의학연구소",
+      "code": "003190",
+      "price": "2100",
+      "change_pct": "0",
+      "board_count": 9,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/044130",
+      "url": "https://ustock.naver.com/stock/003190",
       "ranks": [
+        "인기",
         "상승률",
         "시총"
       ]
@@ -2227,12 +2197,54 @@
     {
       "name": "현대카드",
       "code": "065900",
-      "price": "",
-      "change_pct": "",
-      "board_count": 5,
+      "price": "11400",
+      "change_pct": "0",
+      "board_count": 6,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/065900",
+      "ranks": [
+        "인기",
+        "상승률",
+        "시총"
+      ]
+    },
+    {
+      "name": "뷰텔",
+      "code": "273220",
+      "price": "23000",
+      "change_pct": "0",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/273220",
+      "ranks": [
+        "인기",
+        "시총"
+      ]
+    },
+    {
+      "name": "브이페이먼츠",
+      "code": "373560",
+      "price": "12",
+      "change_pct": "0",
+      "board_count": 2,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/373560",
+      "ranks": [
+        "인기"
+      ]
+    },
+    {
+      "name": "리딩투자증권",
+      "code": "044130",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/044130",
       "ranks": [
         "상승률",
         "시총"
@@ -2243,39 +2255,10 @@
       "code": "340460",
       "price": "",
       "change_pct": "",
-      "board_count": 7,
+      "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/340460",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "에스케이플라즈마",
-      "code": "363540",
-      "price": "",
-      "change_pct": "",
-      "board_count": 7,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/363540",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "뉴라텍",
-      "code": "0134Y0",
-      "price": "",
-      "change_pct": "",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0134Y0",
       "ranks": [
         "상승률",
         "시총",
@@ -2287,7 +2270,7 @@
       "code": "169310",
       "price": "",
       "change_pct": "",
-      "board_count": 5,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/169310",
@@ -2297,75 +2280,17 @@
       ]
     },
     {
-      "name": "알앤엘재생의학연구소",
-      "code": "003190",
+      "name": "에스케이플라즈마",
+      "code": "363540",
       "price": "",
       "change_pct": "",
-      "board_count": 7,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/003190",
+      "url": "https://ustock.naver.com/stock/363540",
       "ranks": [
         "상승률",
         "시총"
-      ]
-    },
-    {
-      "name": "아크로스",
-      "code": "268200",
-      "price": "",
-      "change_pct": "",
-      "board_count": 1,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/268200",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "바디프랜드",
-      "code": "191390",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/191390",
-      "ranks": [
-        "상승률",
-        "시총"
-      ]
-    },
-    {
-      "name": "비나우",
-      "code": "0082M0",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/0082M0",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "당근마켓",
-      "code": "426920",
-      "price": "",
-      "change_pct": "",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/426920",
-      "ranks": [
-        "상승률",
-        "시총",
-        "매출상승"
       ]
     },
     {
@@ -2382,11 +2307,54 @@
       ]
     },
     {
+      "name": "아크로스",
+      "code": "268200",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/268200",
+      "ranks": [
+        "상승률",
+        "시총"
+      ]
+    },
+    {
+      "name": "당근마켓",
+      "code": "426920",
+      "price": "",
+      "change_pct": "",
+      "board_count": 8,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/426920",
+      "ranks": [
+        "상승률",
+        "시총",
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바디프랜드",
+      "code": "191390",
+      "price": "",
+      "change_pct": "",
+      "board_count": 6,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/191390",
+      "ranks": [
+        "상승률",
+        "시총"
+      ]
+    },
+    {
       "name": "패스트파이브",
       "code": "347800",
       "price": "",
       "change_pct": "",
-      "board_count": 4,
+      "board_count": 3,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/347800",
@@ -2490,7 +2458,7 @@
       "code": "170190",
       "price": "",
       "change_pct": "",
-      "board_count": 9,
+      "board_count": 5,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/170190",
@@ -2516,7 +2484,7 @@
       "code": "497430",
       "price": "",
       "change_pct": "",
-      "board_count": 1,
+      "board_count": 2,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/497430",
@@ -2674,37 +2642,10 @@
       "code": "424700",
       "price": "",
       "change_pct": "",
-      "board_count": 8,
+      "board_count": 3,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/424700",
-      "ranks": [
-        "시총"
-      ]
-    },
-    {
-      "name": "한국신용데이터",
-      "code": "360160",
-      "price": "",
-      "change_pct": "",
-      "board_count": 2,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/360160",
-      "ranks": [
-        "시총",
-        "매출상승"
-      ]
-    },
-    {
-      "name": "피노바이오",
-      "code": "390710",
-      "price": "",
-      "change_pct": "",
-      "board_count": 8,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/390710",
       "ranks": [
         "시총"
       ]
@@ -2714,7 +2655,7 @@
       "code": "067430",
       "price": "",
       "change_pct": "",
-      "board_count": 2,
+      "board_count": 5,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/067430",
@@ -2727,13 +2668,26 @@
       "code": "232150",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/232150",
       "ranks": [
         "시총",
         "매출상승"
+      ]
+    },
+    {
+      "name": "아이지에이웍스",
+      "code": "438340",
+      "price": "",
+      "change_pct": "",
+      "board_count": 3,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/438340",
+      "ranks": [
+        "시총"
       ]
     },
     {
@@ -2758,19 +2712,6 @@
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/039330",
-      "ranks": [
-        "매출상승"
-      ]
-    },
-    {
-      "name": "바즈바이오메딕",
-      "code": "474630",
-      "price": "",
-      "change_pct": "",
-      "board_count": 5,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/474630",
       "ranks": [
         "매출상승"
       ]
@@ -2832,10 +2773,23 @@
       "code": "247670",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 1,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/247670",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "수양켐텍",
+      "code": "163290",
+      "price": "",
+      "change_pct": "",
+      "board_count": 8,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/163290",
       "ranks": [
         "매출상승"
       ]
@@ -2845,7 +2799,7 @@
       "code": "082130",
       "price": "",
       "change_pct": "",
-      "board_count": 2,
+      "board_count": 1,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/082130",
@@ -2871,7 +2825,7 @@
       "code": "039090",
       "price": "",
       "change_pct": "",
-      "board_count": 3,
+      "board_count": 2,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/039090",
@@ -2888,6 +2842,32 @@
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/0013S0",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "바이오제닉스",
+      "code": "215820",
+      "price": "",
+      "change_pct": "",
+      "board_count": 6,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/215820",
+      "ranks": [
+        "매출상승"
+      ]
+    },
+    {
+      "name": "한국신용데이터",
+      "code": "360160",
+      "price": "",
+      "change_pct": "",
+      "board_count": 4,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/360160",
       "ranks": [
         "매출상승"
       ]
@@ -2910,11 +2890,11 @@
     {
       "name": "사운드백신",
       "code": "274460",
-      "price": "42",
-      "change": "7",
-      "change_pct": "20.0",
-      "volume": "15118",
-      "amount": "635277",
+      "price": "43",
+      "change": "4",
+      "change_pct": "10.26",
+      "volume": "36129",
+      "amount": "1736384",
       "platform": "K-OTC",
       "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B0%B1%EC%8B%A0",
       "ranks": [
@@ -2922,98 +2902,14 @@
         "거래량",
         "상승률"
       ],
-      "volume_int": 15118
-    },
-    {
-      "name": "두나무",
-      "code": "389930",
-      "price": "276000",
-      "change_pct": "-4.83",
-      "board_count": 226,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/389930",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "4247",
-      "volume_int": 4247
-    },
-    {
-      "name": "에스엠랩",
-      "code": "419350",
-      "price": "845",
-      "change_pct": "11.18",
-      "board_count": 35,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/419350",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume": "2313",
-      "volume_int": 2313
-    },
-    {
-      "name": "오아시스",
-      "code": "370190",
-      "price": "9000",
-      "change_pct": "-0.55",
-      "board_count": 25,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/370190",
-      "ranks": [
-        "거래량",
-        "인기",
-        "상승률",
-        "시총"
-      ],
-      "volume": "2099",
-      "volume_int": 2099
-    },
-    {
-      "name": "오리온이엔씨",
-      "code": "416920",
-      "price": "2850",
-      "change_pct": "-0.35",
-      "board_count": 17,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/416920",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume": "1901",
-      "volume_int": 1901
-    },
-    {
-      "name": "아이월드제약",
-      "code": "323530",
-      "price": "310",
-      "change_pct": "1.64",
-      "board_count": 14,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/323530",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume": "1737",
-      "volume_int": 1737
+      "volume_int": 36129
     },
     {
       "name": "무신사",
       "code": "458860",
-      "price": "21800",
-      "change_pct": "0",
-      "board_count": 48,
+      "price": "20000",
+      "change_pct": "1.01",
+      "board_count": 50,
       "ipo_badge": true,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/458860",
@@ -3025,15 +2921,15 @@
         "시총",
         "매출상승"
       ],
-      "volume": "1065",
-      "volume_int": 1065
+      "volume": "14134",
+      "volume_int": 14134
     },
     {
       "name": "컬리",
       "code": "408480",
-      "price": "22900",
-      "change_pct": "-0.87",
-      "board_count": 45,
+      "price": "23100",
+      "change_pct": "0.87",
+      "board_count": 32,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/408480",
@@ -3043,31 +2939,99 @@
         "상승률",
         "시총"
       ],
-      "volume": "514",
-      "volume_int": 514
+      "volume": "1838",
+      "volume_int": 1838
     },
     {
-      "name": "셀메드",
-      "code": "238930",
-      "price": "4310",
-      "change_pct": "0",
+      "name": "오리온이엔씨",
+      "code": "416920",
+      "price": "2980",
+      "change_pct": "1.71",
       "board_count": 17,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/238930",
+      "url": "https://ustock.naver.com/stock/416920",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "247",
-      "volume_int": 247
+      "volume": "839",
+      "volume_int": 839
+    },
+    {
+      "name": "에스엠랩",
+      "code": "419350",
+      "price": "840",
+      "change_pct": "-2.33",
+      "board_count": 37,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/419350",
+      "ranks": [
+        "거래량",
+        "인기"
+      ],
+      "volume": "751",
+      "volume_int": 751
+    },
+    {
+      "name": "아리바이오",
+      "code": "192230",
+      "price": "27500",
+      "change": "1450",
+      "change_pct": "5.57",
+      "volume": "721",
+      "amount": "19406500",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률"
+      ],
+      "volume_int": 721
+    },
+    {
+      "name": "두나무",
+      "code": "389930",
+      "price": "251000",
+      "change_pct": "-4.2",
+      "board_count": 109,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/389930",
+      "ranks": [
+        "거래량",
+        "인기",
+        "상승률",
+        "시총"
+      ],
+      "volume": "328",
+      "volume_int": 328
+    },
+    {
+      "name": "한국지네틱바이오팜",
+      "code": "241140",
+      "price": "1859",
+      "change": "429",
+      "change_pct": "30.0",
+      "volume": "160",
+      "amount": "297440",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%ED%95%9C%EA%B5%AD%EC%A7%80%EB%84%A4%ED%8B%B1%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률"
+      ],
+      "volume_int": 160
     },
     {
       "name": "야놀자",
       "code": "350920",
-      "price": "11300",
-      "change_pct": "-6.61",
-      "board_count": 32,
+      "price": "11400",
+      "change_pct": "-11.63",
+      "board_count": 29,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/350920",
@@ -3077,31 +3041,14 @@
         "상승률",
         "시총"
       ],
-      "volume": "166",
-      "volume_int": 166
-    },
-    {
-      "name": "한국지네틱바이오팜",
-      "code": "241140",
-      "price": "2080",
-      "change": "480",
-      "change_pct": "30.0",
-      "volume": "150",
-      "amount": "312000",
-      "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%ED%95%9C%EA%B5%AD%EC%A7%80%EB%84%A4%ED%8B%B1%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C",
-      "ranks": [
-        "거래대금",
-        "거래량",
-        "상승률"
-      ],
-      "volume_int": 150
+      "volume": "156",
+      "volume_int": 156
     },
     {
       "name": "에너진",
       "code": "403680",
-      "price": "2700",
-      "change_pct": "8",
+      "price": "2500",
+      "change_pct": "0",
       "board_count": 16,
       "ipo_badge": false,
       "platform": "네이버비상장",
@@ -3110,32 +3057,15 @@
         "거래량",
         "인기"
       ],
-      "volume": "100",
-      "volume_int": 100
-    },
-    {
-      "name": "아리바이오",
-      "code": "192230",
-      "price": "27500",
-      "change": "3550",
-      "change_pct": "14.82",
-      "volume": "92",
-      "amount": "2527950",
-      "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4",
-      "ranks": [
-        "거래대금",
-        "거래량",
-        "상승률"
-      ],
-      "volume_int": 92
+      "volume": "40",
+      "volume_int": 40
     },
     {
       "name": "빗썸",
       "code": "341650",
-      "price": "130000",
+      "price": "103000",
       "change_pct": "0",
-      "board_count": 18,
+      "board_count": 25,
       "ipo_badge": false,
       "platform": "네이버비상장",
       "url": "https://ustock.naver.com/stock/341650",
@@ -3145,56 +3075,92 @@
         "상승률",
         "시총"
       ],
-      "volume": "64",
-      "volume_int": 64
+      "volume": "24",
+      "volume_int": 24
     },
     {
-      "name": "메타빌드",
-      "code": "469270",
-      "price": "5500",
+      "name": "아이월드제약",
+      "code": "323530",
+      "price": "320",
       "change_pct": "0",
-      "board_count": 3,
+      "board_count": 13,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/469270",
+      "url": "https://ustock.naver.com/stock/323530",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "36",
-      "volume_int": 36
+      "volume": "5",
+      "volume_int": 5
     },
     {
-      "name": "솔젠트",
-      "code": "145730",
-      "price": "800",
-      "change_pct": "-20",
+      "name": "제이앤드",
+      "code": "104690",
+      "price": "27",
+      "change": "6",
+      "change_pct": "28.57",
+      "volume": "3",
+      "amount": "81",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%A0%9C%EC%9D%B4%EC%95%A4%EB%93%9C",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률"
+      ],
+      "volume_int": 3
+    },
+    {
+      "name": "삼성메디슨",
+      "code": "018360",
+      "price": "9500",
+      "change": "100",
+      "change_pct": "1.06",
+      "volume": "1",
+      "amount": "9500",
+      "platform": "K-OTC",
+      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EC%82%BC%EC%84%B1%EB%A9%94%EB%94%94%EC%8A%A8",
+      "ranks": [
+        "거래대금",
+        "거래량",
+        "상승률",
+        "시가총액"
+      ],
+      "volume_int": 1
+    },
+    {
+      "name": "케이솔루션",
+      "code": "413490",
+      "price": "6550",
+      "change_pct": "0",
       "board_count": 8,
       "ipo_badge": false,
       "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/145730",
+      "url": "https://ustock.naver.com/stock/413490",
+      "ranks": [
+        "거래량",
+        "인기",
+        "매출상승"
+      ],
+      "volume": "1",
+      "volume_int": 1
+    },
+    {
+      "name": "컬리",
+      "code": "A408480",
+      "price": "21500",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 3401,
+      "category": "ecommerce",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
       "ranks": [
         "거래량",
         "인기"
       ],
-      "volume": "17",
-      "volume_int": 17
-    },
-    {
-      "name": "다함이텍",
-      "code": "009280",
-      "price": "23500",
-      "change": "-8000",
-      "change_pct": "-25.4",
-      "volume": "1",
-      "amount": "23500",
-      "platform": "K-OTC",
-      "url": "https://www.k-otc.or.kr/public/main/search?searchWord=%EB%8B%A4%ED%95%A8%EC%9D%B4%ED%85%8D",
-      "ranks": [
-        "거래대금",
-        "거래량"
-      ],
-      "volume_int": 1
+      "volume_int": 0
     },
     {
       "name": "비바리퍼블리카",
@@ -3202,7 +3168,7 @@
       "price": "",
       "change": "",
       "change_pct": "",
-      "visit": 3238,
+      "visit": 3071,
       "category": "fintech",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EB%B9%84%EB%B0%94%EB%A6%AC%ED%8D%BC%EB%B8%94%EB%A6%AC%EC%B9%B4-17/",
@@ -3215,60 +3181,12 @@
       "volume_int": 0
     },
     {
-      "name": "유네코",
-      "code": "A064510",
-      "price": "600",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 600,
-      "category": "etc",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%9C%A0%EB%84%A4%EC%BD%94-778/",
-      "ranks": [
-        "거래량"
-      ],
-      "volume_int": 0
-    },
-    {
-      "name": "컬리",
-      "code": "A408480",
-      "price": "23500",
-      "change": "0 (0%)",
-      "change_pct": "0",
-      "visit": 2944,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EC%BB%AC%EB%A6%AC-3/",
-      "ranks": [
-        "거래량",
-        "인기"
-      ],
-      "volume_int": 0
-    },
-    {
-      "name": "무신사",
-      "code": "A458860",
-      "price": "",
-      "change": "",
-      "change_pct": "",
-      "visit": 3139,
-      "category": "ecommerce",
-      "platform": "서울거래소",
-      "url": "https://www.seoulexchange.kr/stocks/%EB%AC%B4%EC%8B%A0%EC%82%AC-14/",
-      "ranks": [
-        "거래량",
-        "상승",
-        "인기"
-      ],
-      "volume_int": 0
-    },
-    {
       "name": "에스엠랩",
       "code": "A419350",
-      "price": "790",
-      "change": "-31 (-3.78%)",
-      "change_pct": "-3.78",
-      "visit": 4269,
+      "price": "802",
+      "change": "2 (0.25%)",
+      "change_pct": "0.25",
+      "visit": 5352,
       "category": "manufacturing",
       "platform": "서울거래소",
       "url": "https://www.seoulexchange.kr/stocks/%EC%97%90%EC%8A%A4%EC%97%A0%EB%9E%A9-48/",
@@ -3280,18 +3198,68 @@
       "volume_int": 0
     },
     {
-      "name": "케이솔루션",
-      "code": "413490",
-      "price": "6600",
-      "change_pct": "1.54",
-      "board_count": 6,
-      "ipo_badge": false,
-      "platform": "네이버비상장",
-      "url": "https://ustock.naver.com/stock/413490",
+      "name": "두나무",
+      "code": "A389930",
+      "price": "",
+      "change": "",
+      "change_pct": "",
+      "visit": 2912,
+      "category": "platform",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EB%91%90%EB%82%98%EB%AC%B4-327/",
       "ranks": [
         "거래량",
         "인기",
-        "매출상승"
+        "시총"
+      ],
+      "volume_int": 0
+    },
+    {
+      "name": "쎄니팡",
+      "code": "A251430",
+      "price": "600",
+      "change": "0 (0%)",
+      "change_pct": "0",
+      "visit": 4679,
+      "category": "etc",
+      "platform": "서울거래소",
+      "url": "https://www.seoulexchange.kr/stocks/%EC%8E%84%EB%8B%88%ED%8C%A1-112/",
+      "ranks": [
+        "거래량",
+        "인기"
+      ],
+      "volume_int": 0
+    },
+    {
+      "name": "셀메드",
+      "code": "238930",
+      "price": "4000",
+      "change_pct": "-4.76",
+      "board_count": 17,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/238930",
+      "ranks": [
+        "거래량",
+        "인기"
+      ],
+      "volume": "0",
+      "volume_int": 0
+    },
+    {
+      "name": "오아시스",
+      "code": "370190",
+      "price": "8800",
+      "change_pct": "0",
+      "board_count": 17,
+      "ipo_badge": false,
+      "platform": "네이버비상장",
+      "url": "https://ustock.naver.com/stock/370190",
+      "ranks": [
+        "거래량",
+        "인기",
+        "상승률",
+        "시총"
       ],
       "volume": "0",
       "volume_int": 0
@@ -3690,9 +3658,9 @@
   "summary": {
     "kotc_count": 9,
     "seoul_count": 14,
-    "naver_count": 79,
-    "total": 102,
-    "volume_spike_count": 23,
+    "naver_count": 78,
+    "total": 101,
+    "volume_spike_count": 22,
     "ready_to_ipo_count": 22,
     "revenue_up_count": 30
   }
