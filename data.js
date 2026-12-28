@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "updated_at": "2026-12-21 09:00",
+  "updated_at": "2026-12-28 09:00",
   "news": {
     "updated_at": "2026-12-07 09:00",
     "keyword_stats": {
